@@ -1,0 +1,10 @@
+##fileformat=VCFv4.2
+##source=ngt-evidence-v0.1-toy
+##reference=TOY-Tair10-like
+##INFO=<ID=INTENDED,Number=0,Type=Flag,Description="Overlaps an intended target site">
+##INFO=<ID=NOMINATED_OT,Number=0,Type=Flag,Description="Overlaps a nominated off-target site">
+##INFO=<ID=CDS,Number=1,Type=String,Description="Toy protein-coding sequence identifier">
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO	FORMAT	TOY-NGT1-0001
+Chr1	1001	INT.EDS1	G	A	99	PASS	INTENDED;CDS=AT1GEDS1	GT	1/1
+Chr2	5001	INT.RPS2	C	T	99	PASS	INTENDED;CDS=AT2GRPS2	GT	1/1
+Chr1	25001	OT.EDS1.mm2	A	G	60	PASS	NOMINATED_OT;CDS=AT1GPSEUDO	GT	0/1

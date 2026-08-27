@@ -1,0 +1,3 @@
+generation	material_id	method	ngt_step	parent_a	parent_b	notes
+G0	TOY-WT-COL	conventional	no	.	.	isogenic parent
+G1	TOY-NGT1-0001	transformation_SDN1	yes	TOY-WT-COL	.	first and only NGT step in this toy

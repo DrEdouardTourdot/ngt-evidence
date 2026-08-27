@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: "ngt-evidence"
+message: "If you use this schema or testdata, please cite the technical note and this repository."
+type: software
+authors:
+  - family-names: Tourdot
+    given-names: Edouard
+    orcid: "https://orcid.org/0000-0002-5446-1457"
+version: "0.1.0"
+date-released: "2026-08-27"
+license: MIT
+url: "https://github.com/DrEdouardTourdot/ngt-evidence"
+references:
+  - type: report
+    title: "Proving Category 1 NGT: the molecular characterisation burden under Regulation (EU) 2026/1388"
+    authors:
+      - family-names: Tourdot
+        given-names: Edouard
+    year: 2026
+    doi: "10.5281/zenodo.22007934"
