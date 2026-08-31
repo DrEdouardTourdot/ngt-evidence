@@ -8,5 +8,5 @@ assembly: TOY-Tair10-like
 technique_intended: SDN1
 verification_context: "Art. 6 verification request (synthetic; not submitted)"
 n_intended_sites: 2
-n_nominated_offtargets: 2
+n_nominated_offtargets: 3
 notes: "All coordinates and alleles are invented for schema testing."

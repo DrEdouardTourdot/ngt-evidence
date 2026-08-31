@@ -1,0 +1,5 @@
+residual_insert: no
+residual_insert_evidence: toy_junction_PCR
+chimerism: untested
+chimerism_evidence: none
+notes: "Event-level flags (Qin 2025 residual marker/T-DNA; Santoro 2025 regenerant chimerism). Copied onto every register row. A residual insert that changes sequence must also be a VCF record to count against Annex I."
