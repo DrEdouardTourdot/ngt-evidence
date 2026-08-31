@@ -1,8 +1,0 @@
-mod_id	chrom	pos	ref	alt	intended	nominated_ot	present	evidence_present	evidence_absent	attribution	attribution_evidence	technique_class	entry_route	cds_id	counts_against_cds	counts_against_20	homeolog_group	imputation_rule	gene_pool_ok	interrupts_endogenous	chimeric_protein	residual_insert	chimerism	notes
-INT.EDS1	Chr1	1001	G	A	yes	no	yes	toy_VCF	.	NGT	intended_site	SDN1	transformation	AT1GEDS1	1	1	.	literal	.	no	no	no	untested	present intended allele; attributed to NGT
-INT.RPS2	Chr2	5001	C	T	yes	no	yes	toy_VCF	.	NGT	intended_site	SDN1	transformation	AT2GRPS2	1	1	.	literal	.	no	no	no	untested	present intended allele; attributed to NGT
-OT.EDS1.mm2	Chr1	25001	A	G	no	yes	yes	toy_VCF	.	NGT	nominated_ot_present	SDN1	transformation	AT1GPSEUDO	1	1	.	literal	.	no	no	no	untested	present nominated off-target; attributed to NGT; consumes Annex I budget
-SOM.TC.1	Chr5	90001	C	T	no	no	yes	toy_VCF	.	somaclonal	regenerant_VCF	SDN1	transformation	AT5GSOMA	0	0	.	literal	.	no	no	no	untested	present in no-nuclease regenerant; excluded from Annex I budget
-UNK.PRIV.1	Chr5	91001	G	A	no	no	yes	toy_VCF	.	unassigned	private_to_event	SDN1	transformation	.	0	0	.	literal	.	no	no	no	untested	present only in the event, not intended/nominated; not attributed; does not consume budget
-OT.RPS2.mm3	Chr3	8001	.	.	no	yes	no	none	amplicon	.	.	SDN1	transformation	.	0	0	.	literal	.	.	.	no	untested	nominated off-target assayed and absent; does not consume the Annex I budget
-OT.UNT.mm4	Chr4	12001	.	.	no	yes	untested	none	.	.	.	SDN1	transformation	.	0	0	.	literal	.	.	.	no	untested	nominated off-target with no assay and no variant call; does not consume the Annex I budget until presence is shown
