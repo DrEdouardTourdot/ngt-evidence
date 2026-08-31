@@ -1,0 +1,3 @@
+generation	material_id	method	ngt_step	parent_a	parent_b	notes
+G0	TOY-WT-CS	conventional	no	.	.	isogenic parent (Chinese Spring-like toy)
+G1	TOY-WHEAT-MLO-0001	transformation_SDN1	yes	TOY-WT-CS	.	single NGT step; three TaMLO homeologues plus one cisgenic inversion

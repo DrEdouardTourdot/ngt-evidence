@@ -1,0 +1,6 @@
+##fileformat=VCFv4.2
+##source=ngt-evidence-v0.5-toy
+##reference=TOY-IWGSC-like
+##INFO=<ID=SOMACLONAL,Number=0,Type=Flag,Description="Seen in a tissue-culture regenerant without the nuclease">
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO	FORMAT	TOY-REGEN-0001
+Chr1D	9941205	SOM.TC.1	G	A	40	PASS	SOMACLONAL	GT	1/1

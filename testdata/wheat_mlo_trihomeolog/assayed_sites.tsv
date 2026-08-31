@@ -1,0 +1,2 @@
+chrom	start	end	name	method	call	evidence_ref
+Chr2A	8842099	8842100	OT.MLO.absent	targeted_amplicon	absent	testdata/wheat_mlo_trihomeolog/assayed_sites.tsv:OT.MLO.absent

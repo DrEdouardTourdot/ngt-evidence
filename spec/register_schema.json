@@ -1,0 +1,180 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/DrEdouardTourdot/ngt-evidence/spec/register_schema.json",
+  "title": "Annex I modification register (ngt-evidence v0.5)",
+  "description": "One object per TSV row. The filled register is an input to the molecular characterisation section of an Art. 6 / Art. 7 verification request, not that section. scripts/fill_register.py must keep REGISTER_COLUMNS in the same order as items.properties.",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "mod_id",
+      "chrom",
+      "pos",
+      "ref",
+      "alt",
+      "variant_class",
+      "nt_change_length",
+      "feature_class",
+      "annex_I_basis",
+      "repair_event_id",
+      "intended",
+      "nominated_ot",
+      "present",
+      "zygosity",
+      "evidence_method",
+      "evidence_ref",
+      "attribution",
+      "attribution_evidence",
+      "technique_class",
+      "entry_route",
+      "cds_id",
+      "counts_against_cds",
+      "counts_against_20",
+      "homeolog_group",
+      "imputation_rule",
+      "gene_pool_ok",
+      "interrupts_endogenous",
+      "chimeric_protein",
+      "residual_insert",
+      "chimerism",
+      "notes"
+    ],
+    "properties": {
+      "mod_id": {
+        "type": "string",
+        "description": "Stable identifier of this row inside the pack."
+      },
+      "chrom": {
+        "type": "string",
+        "description": "Chromosome on the isogenic-parent assembly."
+      },
+      "pos": {
+        "type": "string",
+        "description": "1-based position as written in the TSV (integer or '.' for untyped nominated sites)."
+      },
+      "ref": {
+        "type": "string",
+        "description": "Reference allele versus the isogenic parent, or '.' / N / symbolic."
+      },
+      "alt": {
+        "type": "string",
+        "description": "Alternate allele, or '.' / symbolic ALT such as <INV>."
+      },
+      "variant_class": {
+        "type": "string",
+        "enum": ["SNV", "substitution", "insertion", "deletion", "complex_indel", "inversion", "translocation", "."],
+        "description": "Point 1(a) caps substitution and insertion at 20 nt; point 1(b) does not cap deletions."
+      },
+      "nt_change_length": {
+        "type": "string",
+        "description": "Nucleotides substituted, inserted, deleted or inverted. '.' when unknown."
+      },
+      "feature_class": {
+        "type": "string",
+        "enum": ["exon", "intron", "regulatory", "intergenic", "UTR", "."],
+        "description": "Annex I point 1 exempts introns and regulatory sequences from the ceiling of three per CDS."
+      },
+      "annex_I_basis": {
+        "type": "string",
+        "enum": ["1a", "1b", "2a(i)", "2a(ii)", "2a(iii)", "."],
+        "description": "Legal qualification under Annex I. Distinct from technique_class (technical note §3.9). Tokens follow the adopted numbering, not 2a_i."
+      },
+      "repair_event_id": {
+        "type": "string",
+        "description": "Shared by rows that are one NHEJ outcome (technical note §3.4)."
+      },
+      "intended": {
+        "type": "string",
+        "enum": ["yes", "no"]
+      },
+      "nominated_ot": {
+        "type": "string",
+        "enum": ["yes", "no"]
+      },
+      "present": {
+        "type": "string",
+        "enum": ["yes", "no", "untested"],
+        "description": "Experimental status in the submitted plant. Not renamed to presence_status: the three-state field is this column."
+      },
+      "zygosity": {
+        "type": "string",
+        "description": "VCF GT (0/1, 1/1, 0/0, .). Council document ST 15275/23 ADD 4 records that zygosity is indifferent to the count."
+      },
+      "evidence_method": {
+        "type": "string",
+        "description": "How `present` was established (toy_VCF, WGS, targeted_amplicon, none, …)."
+      },
+      "evidence_ref": {
+        "type": "string",
+        "description": "Accession, file or report section. A nominated site shown absent needs its own proof."
+      },
+      "attribution": {
+        "type": "string",
+        "enum": ["NGT", "somaclonal", "preexisting", "unassigned", "."]
+      },
+      "attribution_evidence": {
+        "type": "string",
+        "enum": ["intended_site", "nominated_ot_present", "regenerant_VCF", "private_to_event", "."]
+      },
+      "technique_class": {
+        "type": "string",
+        "enum": ["SDN1", "SDN2", "SDN3", "cisgenesis", "preexisting", "unknown"],
+        "description": "Laboratory route. Not the Annex I limb."
+      },
+      "entry_route": {
+        "type": "string",
+        "enum": ["transformation", "crossing", "unknown"]
+      },
+      "cds_id": {
+        "type": "string",
+        "description": "Protein-coding sequence identifier, or '.'."
+      },
+      "counts_against_cds": {
+        "type": "string",
+        "enum": ["0", "1"],
+        "description": "1 only if present=yes AND attribution=NGT AND annex_I_basis in {1a,1b} AND feature_class=exon."
+      },
+      "counts_against_20": {
+        "type": "string",
+        "enum": ["0", "1"],
+        "description": "Points 1 and 2 both count under Annex I point 3. Under ST15275_homeolog extra homeologues of a filled group are 0."
+      },
+      "homeolog_group": {
+        "type": "string",
+        "description": "Identifier if homeologues of the same gene are edited together, else '.'."
+      },
+      "imputation_rule": {
+        "type": "string",
+        "enum": ["literal", "ST15275_homeolog"],
+        "description": "literal is the conservative default (each NGT allele counts). ST15275_homeolog is Council document ST 15275/23 ADD 4 and must be justified case by case."
+      },
+      "gene_pool_ok": {
+        "type": "string",
+        "description": "Cisgenesis only (Annex I point 2(b)(i))."
+      },
+      "interrupts_endogenous": {
+        "type": "string",
+        "description": "Cisgenesis / large disruption (Annex I point 2(b)(ii))."
+      },
+      "chimeric_protein": {
+        "type": "string",
+        "description": "Annex I point 2 language (Art. 3(22)); not regenerant mosaicism."
+      },
+      "residual_insert": {
+        "type": "string",
+        "enum": ["yes", "no", "untested", "."],
+        "description": "Event-level flag (Qin 2025 conceptual link). Copied onto every row."
+      },
+      "chimerism": {
+        "type": "string",
+        "enum": ["yes", "no", "untested", "."],
+        "description": "Event-level flag (Santoro 2025 conceptual link). Copied onto every row."
+      },
+      "notes": {
+        "type": "string",
+        "description": "Free text for open legal questions."
+      }
+    }
+  }
+}

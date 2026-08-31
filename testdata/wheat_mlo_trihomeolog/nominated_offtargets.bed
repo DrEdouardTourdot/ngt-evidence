@@ -1,0 +1,4 @@
+# chrom	start	end	name	score	strand
+Chr5B	45112039	45112040	OT.MLO.intron	0	+
+Chr2A	8842099	8842100	OT.MLO.absent	0	+
+Chr7D	110000	110001	OT.UNT.mm4	0	+

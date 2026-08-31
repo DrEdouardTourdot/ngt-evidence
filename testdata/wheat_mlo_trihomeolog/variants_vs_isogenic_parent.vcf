@@ -1,0 +1,25 @@
+##fileformat=VCFv4.2
+##source=ngt-evidence-v0.5-toy
+##reference=TOY-IWGSC-like
+##INFO=<ID=INTENDED,Number=0,Type=Flag,Description="Overlaps an intended target site">
+##INFO=<ID=NOMINATED_OT,Number=0,Type=Flag,Description="Overlaps a nominated off-target site">
+##INFO=<ID=CDS,Number=1,Type=String,Description="Toy protein-coding sequence identifier">
+##INFO=<ID=FEATURE,Number=1,Type=String,Description="exon|intron|regulatory|intergenic|UTR">
+##INFO=<ID=ANNEX,Number=1,Type=String,Description="Annex I basis: 1a|1b|2a(i)|2a(ii)|2a(iii)">
+##INFO=<ID=HOMELOG,Number=1,Type=String,Description="Homeologue group identifier">
+##INFO=<ID=REPAIR,Number=1,Type=String,Description="Shared id for rows that are one NHEJ outcome">
+##INFO=<ID=VARCLASS,Number=1,Type=String,Description="Override variant class">
+##INFO=<ID=SVLEN,Number=1,Type=Integer,Description="Symbolic-ALT length">
+##INFO=<ID=TECH,Number=1,Type=String,Description="Per-row technique_class override">
+##INFO=<ID=GENEPOOL,Number=1,Type=String,Description="gene_pool_ok for cisgenesis rows">
+##INFO=<ID=INTERRUPT,Number=1,Type=String,Description="interrupts_endogenous">
+##INFO=<ID=CHIMERIC,Number=1,Type=String,Description="chimeric_protein">
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO	FORMAT	TOY-WHEAT-MLO-0001
+Chr5A	15432019	INT.MLO-A	GCT	G	99	PASS	INTENDED;CDS=TraesCS5A02G273000;FEATURE=exon;ANNEX=1b;HOMELOG=TaMLO;REPAIR=EVT.MLO-A	GT	1/1
+Chr4B	16210453	INT.MLO-B.del	TCCG	T	99	PASS	INTENDED;CDS=TraesCS4B02G302700;FEATURE=exon;ANNEX=1b;HOMELOG=TaMLO;REPAIR=EVT.MLO-B	GT	0/1
+Chr4B	16210450	INT.MLO-B.ins	T	TA	99	PASS	INTENDED;CDS=TraesCS4B02G302700;FEATURE=exon;ANNEX=1a;HOMELOG=TaMLO;REPAIR=EVT.MLO-B	GT	0/1
+Chr4D	14980112	INT.MLO-D	C	CA	99	PASS	INTENDED;CDS=TraesCS4D02G298100;FEATURE=exon;ANNEX=1a;HOMELOG=TaMLO;REPAIR=EVT.MLO-D	GT	1/1
+Chr2A	40000001	INT.INV-2A	N	<INV>	80	PASS	INTENDED;FEATURE=intergenic;ANNEX=2a(iii);VARCLASS=inversion;SVLEN=5000;REPAIR=EVT.INV-2A;TECH=cisgenesis;GENEPOOL=yes;INTERRUPT=no;CHIMERIC=no	GT	1/1
+Chr5B	45112040	OT.MLO.intron	C	CT	60	PASS	NOMINATED_OT;CDS=TraesCS5B02G890100;FEATURE=intron;ANNEX=1a	GT	1/1
+Chr1D	9941205	SOM.TC.1	G	A	40	PASS	FEATURE=intergenic;ANNEX=1a	GT	1/1
+Chr6B	130001	UNK.PRIV.1	G	A	30	PASS	FEATURE=intergenic;ANNEX=1a	GT	0/1

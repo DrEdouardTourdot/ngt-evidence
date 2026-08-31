@@ -1,0 +1,7 @@
+# chrom	start	end	name	score	strand
+# 0-based half-open. Invented IWGSC-like coordinates.
+# TaMLO-A1 is on 5AL in real wheat; B1/D1 on 4B/4D. The inversion is a point-2(a)(iii) demo.
+Chr5A	15432017	15432019	INT.MLO-A	0	+
+Chr4B	16210449	16210453	INT.MLO-B	0	+
+Chr4D	14980111	14980112	INT.MLO-D	0	+
+Chr2A	40000000	40005000	INT.INV-2A	0	+
